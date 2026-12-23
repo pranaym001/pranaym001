@@ -125,13 +125,10 @@
 
 ---
 
-<h2>💼 Experience</h2>
-
-| Role | Organization | Focus |
-|:---:|:---:|:---:|
-| Web Development Intern | **Prodigy Infotech** | Building and shipping web interfaces |
-| Web Development Intern | **PHD Inforcom** | Front-end and full-stack web development |
-
+| Role | Organization | Duration | Focus |
+|:---:|:---:|:---:|:---:|
+| Data Associate L1 | **Infotact Solutions** *(Remote, Bangalore)* | 08/2026 – 11/2026 | Built **AeroDrift** (AWS monitoring, drift detection, security analysis & automated remediation) and contributed to **GeneWeaver** (core features, debugging & unit tests, cutting recurring issues by ~30%) |
+| Web Developer Intern | **Prodigy Infotech** *(Remote, Mumbai)* | 08/2024 – 09/2024 | Built & deployed a responsive HTML/CSS/JS website across the full SDLC, cutting page load time by ~40%; applied DSA and validated changes against test cases |
 ---
 
 <h2>📜 Certifications &amp; Publication</h2>
